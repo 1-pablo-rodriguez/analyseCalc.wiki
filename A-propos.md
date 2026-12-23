@@ -4,7 +4,7 @@
 
 ## Le projet
 
-AnalyseCalc est un logiciel libre conçu pour la correction des travaux sur tableur dans l'enseignement supérieur. Le projet a été développé pour répondre aux besoins d'évaluation des enseignements d'informatique, notamment en histoire, en géographie et en langues étrangères appliquées.
+AnalyseCalc est un logiciel libre conçu pour la correction des travaux sur tableur dans l'enseignement supérieur. Il est utilisé pour les enseignements d'informatique, notamment en histoire, en géographie, en administration économique et sociale (AES) et en langues étrangères appliquées (LEA).
 
 L'enseignant définit les compétences évaluées et son propre barème. Les étudiants disposent d'un feedback qui leur permet de comprendre leurs résultats et de repérer leurs erreurs.
 
