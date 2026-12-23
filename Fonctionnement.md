@@ -25,6 +25,7 @@ flowchart TD
 
     Z --> D
     N --> D
+    M["Dossier contenant les classeurs des étudiants"] --> D
     C --> D
 
     subgraph R["4. Résultats de l'évaluation"]
