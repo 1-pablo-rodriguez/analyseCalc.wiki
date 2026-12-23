@@ -1,0 +1,1 @@
+**AnalyseCalc** — Pablo Rodriguez · Université d'Artois · [Licence GNU GPL v3](https://github.com/1-pablo-rodriguez/analyseCalc/blob/main/LICENSE) · [Code source](https://github.com/1-pablo-rodriguez/analyseCalc)
