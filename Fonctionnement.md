@@ -46,6 +46,10 @@ flowchart TD
 
 Le fichier d'analyse définit ce qui est évalué et le nombre de points attribué à chaque critère. Il peut être réutilisé d'une année à l'autre ou adapté à un autre exercice. Le classeur de correction sert à construire ce fichier, puis les classeurs rendus par les étudiants sont comparés aux critères définis.
 
+Le fichier d'analyse permet également de personnaliser le feedback grâce aux nœuds de communication, qui peuvent contenir des explications, des illustrations et des captures d'écran. Des titres peuvent être associés aux différentes parties de l'évaluation (feuilles, lignes, cellules, etc.) afin de structurer les résultats présentés à l'étudiant.
+
+Il contient aussi les propriétés de sécurité et de contrôle des classeurs remis, notamment la présence du suivi des modifications, l'auteur initial du fichier, la date de création, la date minimale des modifications et la durée minimale d'édition. L'enseignant configure ces contrôles selon les conditions de l'évaluation.
+
 ## Préparer une évaluation
 
 L'enseignant importe le classeur de correction ODS. Il choisit les éléments à évaluer, ajoute des points et peut préciser les tolérances de comparaison. Il peut aussi définir des groupes de points et des repères statistiques correspondant aux compétences travaillées.
